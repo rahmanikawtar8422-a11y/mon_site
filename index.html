@@ -25,7 +25,7 @@
              <td width="100px" height="130px">
                 
                 <header>
-                    kkkkk
+                    
                 </header>
                 
             </td>
@@ -35,7 +35,7 @@
              <td width="100px" height="130px" style="text-align: center;" >
                
                 <header>
-                    <footer>aaaa</footer>
+                    <footer></footer>
                     
                 </header>
             </td>
